@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "war-ai"
+version = "0.1.0"
+description = ""
+authors = ["wd Yang <wdyang97@gmail.com>"]
+readme = "README.md"
+packages = [{include = "war_ai"}]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+django = "^5.2.6"
+djangorestframework = "^3.16.1"
+drf-yasg = "^1.21.10"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
